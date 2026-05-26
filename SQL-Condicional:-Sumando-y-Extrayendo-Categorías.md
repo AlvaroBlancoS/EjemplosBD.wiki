@@ -1,5 +1,3 @@
-# SQL Condicional: Sumando y Extrayendo Categorías
-
 Este documento explica un ejemplo de consulta SQL que realiza sumas condicionales y extrae etiquetas asociadas a diferentes categorías de productos en una tienda.
 
 ---
