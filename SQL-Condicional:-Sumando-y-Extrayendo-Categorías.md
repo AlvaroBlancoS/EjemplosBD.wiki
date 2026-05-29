@@ -2,23 +2,25 @@ Este documento explica un ejemplo de consulta SQL que realiza sumas condicionale
 
 ---
 
+Antes que nada, dejo la lista de las tablas para practicar y debes escoger en store para practicar: [Lista de las tablas](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Lista-de-las-tablas)
+
 ## Consulta SQL Ejemplo
 
 ```sql
 -- Objetivo: sumar cantidad vendida por categoría y mostrar la moneda
 SELECT
     COALESCE(SUM(CASE WHEN c.category_name = 'Electronics' THEN s.quantity END), 0) AS totalElectronics,
-    MAX(CASE WHEN c.category_name = 'Electronics' THEN u.currency END) AS electronicsCurrency,
+    MAX(CASE WHEN c.category_name = 'Electronics' THEN u.currency_name END) AS electronicsCurrency,
     COALESCE(SUM(CASE WHEN c.category_name = 'Books' THEN s.quantity END), 0) AS totalBooks,
-    MAX(CASE WHEN c.category_name = 'Books' THEN u.currency END) AS booksCurrency
-FROM sales s
-JOIN products p 
-    ON p.id = s.product_id
-LEFT JOIN categories c 
-    ON c.id = p.category_id
-LEFT JOIN currency u
-    ON u.id = s.currency_id
-WHERE s.store_id = 1;
+    MAX(CASE WHEN c.category_name = 'Books' THEN u.currency_name END) AS booksCurrency
+FROM store.sales s
+JOIN store.product p 
+    ON p.id = s.id_product 
+LEFT JOIN store.category c 
+    ON c.id = p.id_category 
+LEFT JOIN store.currency u
+    ON u.id = s.id_currency
+WHERE s.id_sale = 1;
 ```
 
 ---
