@@ -1,5 +1,3 @@
-# INSERT INTO en SQL
-
 ## Introducción
 
 `INSERT INTO` se utiliza para agregar nuevos registros a una tabla.
