@@ -1,3 +1,5 @@
+Antes que nada, dejo la lista de las tablas para practicar y debes escoger en store para practicar: [Lista de las tablas](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Lista-de-las-tablas)
+
 ## Introducción
 
 `INSERT INTO` se utiliza para agregar nuevos registros a una tabla.
