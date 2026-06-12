@@ -1,5 +1,5 @@
 # Base de datos
 ## [Lista de las tablas](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Lista-de-las-tablas)
 ## [Insert Into sencillo](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Insert-Into-sencillo)
-## [Sumando y Extrayendo Categorías en store](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/SQL-Condicional:-Sumando-y-Extrayendo-Categor%C3%ADas)
+## [Sumando y Extrayendo Categorías en store](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/SQL-Condicional:-Sumando-y-Extrayendo-Categor%C3%ADas-en-Store)
 ## [Consultar columnas de una tabla en postgreSQL](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Consultar-Columnas-de-una-Tabla-en-PostgreSQL)
