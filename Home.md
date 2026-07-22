@@ -5,3 +5,5 @@
 ### [Sumando y Extrayendo Categorías en store](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/SQL-Condicional:-Sumando-y-Extrayendo-Categor%C3%ADas-en-Store)
 ### [Consultar columnas de una tabla en postgreSQL](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Consultar-Columnas-de-una-Tabla-en-PostgreSQL)
 ### [CASE en SQL: El equivalente a Switch en Store](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/CASE-en-SQL:-El-equivalente-a-SWITCH-en-Store)
+## Algunos ejemplos
+## [Subconsultas y CTE](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Subconsultas-y-CTE-en-SQL)
