@@ -7,4 +7,5 @@
 ### [CASE en SQL: El equivalente a Switch en Store](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/CASE-en-SQL:-El-equivalente-a-SWITCH-en-Store)
 ## Algunos ejemplos
 ## [Subconsultas y CTE](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Subconsultas-y-CTE-en-SQL)
-## [Restricciones y relaciones entre tablas con information_schema](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Consultar-Restricciones-y-Relaciones-entre-Tablas-con-information_schema-(PostgreSQL)) - IMPORTANTE---> Este apunte puedes averiguar si existen claves foráneas que lo estén utilizando.
+## [Restricciones y relaciones entre tablas con information_schema](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Consultar-Restricciones-y-Relaciones-entre-Tablas-con-information_schema-(PostgreSQL)) 
+- IMPORTANTE ==> Este apunte puedes averiguar si existen claves foráneas que lo estén utilizando.
