@@ -9,3 +9,4 @@
 ## [Subconsultas y CTE](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Subconsultas-y-CTE-en-SQL)
 ## [Restricciones y relaciones entre tablas con information_schema](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Consultar-Restricciones-y-Relaciones-entre-Tablas-con-information_schema-(PostgreSQL)) 
 - IMPORTANTE ==> Este apunte puedes averiguar si existen claves foráneas que lo estén utilizando.
+## [Como cambiar la contraseña de un usuario en PostgreSQL](https://github.com/AlvaroBlancoS/EjemplosBD/wiki/Cambiar-la-contrase%C3%B1a-de-un-usuario-en-PostgreSQL)
